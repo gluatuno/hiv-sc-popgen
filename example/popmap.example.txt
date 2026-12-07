@@ -1,0 +1,6 @@
+patient01_cell01	patient01
+patient01_cell02	patient01
+patient01_cell03	patient01
+patient02_cell01	patient02
+patient02_cell02	patient02
+patient02_cell03	patient02

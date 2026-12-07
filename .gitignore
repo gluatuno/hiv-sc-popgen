@@ -1,0 +1,17 @@
+# Data and results never go in the repository
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.cram
+*.vcf
+*.vcf.gz
+*.vcf.gz.csi
+*.vcf.gz.tbi
+*.out
+*.err
+test/test_run/
+hiv_popgen/
+__pycache__/
